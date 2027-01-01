@@ -1,7 +1,7 @@
 # Sunshift
 **Intelligent AI Workload Placement for Indian Data Centers**
 
-Sunshift is a high-performance optimization engine and executive dashboard built to dynamically schedule and route AI workloads across India's grid infrastructure. By analyzing time-of-day (ToD) tariffs, CEA grid emission factors, and localized WRI water stress indices, Sunshift finds the exact temporal and spatial window to minimize financial cost, carbon footprint, and cooling water consumption.
+Sunshift is a high-performance optimization engine and executive dashboard designed to intelligently schedule and route AI workloads across India's power grid. It uses time-of-day (ToD) tariffs, CEA grid emission factors, and WRI water stress indices to identify the best time and location to run workloads while reducing electricity costs, carbon emissions, and cooling water consumption.
 
 ## Core Features
 * **Multi-Dimensional Optimization:** Vectorized physics engine calculates total KWh, INR cost, kg CO2, and cooling water liters across 72-hour forecast windows.
